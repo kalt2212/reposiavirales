@@ -1,0 +1,46 @@
+{
+  "actualizado": "2026-12-19",
+  "fuente_video": "2026-12-19 gastar menos tokens",
+  "repos": [
+    {
+      "nombre": "Headroom",
+      "repo": "headroomlabs-ai/headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "uso": "Comprime registros, salidas de herramientas y contexto antes de llegar al modelo, para gastar menos tokens con la misma respuesta.",
+      "ejemplo": "Ejemplo: un registro de 10.144 tokens baja a 1.260 y el error importante sigue apareciendo.",
+      "afiliacion": null
+    },
+    {
+      "nombre": "Ponytail",
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "uso": "Hace que tu agente escriba solo el código necesario: primero busca si ya existe o si basta una línea.",
+      "ejemplo": "Ejemplo: en vez de cincuenta líneas nuevas, reutiliza el componente que ya tienes y añade una.",
+      "afiliacion": null
+    },
+    {
+      "nombre": "Gemini Skills",
+      "repo": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "uso": "Habilidades del equipo de Gemini para que tu agente use bien su API y sus SDK, con las prácticas actuales.",
+      "ejemplo": "Ejemplo: le pides una app con Gemini y genera el código con el modelo y el SDK correctos.",
+      "afiliacion": null
+    },
+    {
+      "nombre": "ECC",
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "uso": "Sistema completo para tu agente de código: planifica, prueba, revisa su trabajo y recuerda lo importante entre sesiones.",
+      "ejemplo": "Ejemplo: antes de entregar, tu agente pasa las pruebas y revisa el cambio con contexto fresco.",
+      "afiliacion": null
+    },
+    {
+      "nombre": "Agent Video Toolkit",
+      "repo": "digitalsamba/agent-video-toolkit",
+      "url": "https://github.com/digitalsamba/agent-video-toolkit",
+      "uso": "Tu agente de código hace el vídeo completo: guion, voz, música, imágenes y montaje final en MP4.",
+      "ejemplo": "Ejemplo: «Haz un vídeo corto de las novedades» y obtienes el MP4 listo para publicar.",
+      "afiliacion": null
+    }
+  ]
+}
