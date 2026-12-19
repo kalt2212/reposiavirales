@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repos virales de hoy — @reposiavirales</title>
+<meta name="description" content="Los repos de IA del vídeo de hoy, explicados con ejemplo de uso y enlace oficial.">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#07122b;color:#f5f7ff}
+main{max-width:720px;margin:0 auto;padding:28px 18px 48px}h1{font-size:2rem;line-height:1.1;margin:.2em 0}.sub{color:#b9c6ff}
+.card{background:#0d1d42;border:1px solid #233a75;border-radius:18px;padding:18px;margin:14px 0}
+.card h2{margin:0 0 6px;font-size:1.25rem}.uso{margin:0 0 8px}.ej{color:#ffd84d;margin:0 0 14px}
+a.btn{display:inline-block;background:#ffd84d;color:#07122b;font-weight:700;text-decoration:none;padding:12px 18px;border-radius:999px}
+footer{color:#93a5d8;font-size:.85rem;margin-top:28px}.tag{display:inline-block;background:#16295c;border-radius:999px;padding:4px 10px;font-size:.8rem;color:#b9c6ff}
+</style></head><body><main>
+<span class="tag">@reposiavirales · repos de hoy</span>
+<h1>5 repos para gastar menos tokens y trabajar mejor</h1>
+<p class="sub">Para qué sirve cada uno, con un ejemplo concreto. Enlace oficial a GitHub en cada tarjeta.</p>
+<div id="lista"></div>
+<footer>Contenido creado con ayuda de IA. Enlaces oficiales a GitHub; si algún enlace futuro es de afiliación, irá marcado como tal. Sin promesas de ingresos ni testimonios inventados.</footer>
+</main>
+<script>
+const REPOS=[{"n": "Headroom", "r": "headroomlabs-ai/headroom", "u": "https://github.com/headroomlabs-ai/headroom", "uso": "Comprime registros, salidas de herramientas y contexto antes de llegar al modelo, para gastar menos tokens con la misma respuesta.", "ej": "Ejemplo: un registro de 10.144 tokens baja a 1.260 y el error importante sigue apareciendo."}, {"n": "Ponytail", "r": "DietrichGebert/ponytail", "u": "https://github.com/DietrichGebert/ponytail", "uso": "Hace que tu agente escriba solo el código necesario: primero busca si ya existe o si basta una línea.", "ej": "Ejemplo: en vez de cincuenta líneas nuevas, reutiliza el componente que ya tienes y añade una."}, {"n": "Gemini Skills", "r": "google-gemini/gemini-skills", "u": "https://github.com/google-gemini/gemini-skills", "uso": "Habilidades del equipo de Gemini para que tu agente use bien su API y sus SDK, con las prácticas actuales.", "ej": "Ejemplo: le pides una app con Gemini y genera el código con el modelo y el SDK correctos."}, {"n": "ECC", "r": "affaan-m/ECC", "u": "https://github.com/affaan-m/ECC", "uso": "Sistema completo para tu agente de código: planifica, prueba, revisa su trabajo y recuerda lo importante entre sesiones.", "ej": "Ejemplo: antes de entregar, tu agente pasa las pruebas y revisa el cambio con contexto fresco."}, {"n": "Agent Video Toolkit", "r": "digitalsamba/agent-video-toolkit", "u": "https://github.com/digitalsamba/agent-video-toolkit", "uso": "Tu agente de código hace el vídeo completo: guion, voz, música, imágenes y montaje final en MP4.", "ej": "Ejemplo: «Haz un vídeo corto de las novedades» y obtienes el MP4 listo para publicar."}];
+const src=new URLSearchParams(location.search).get("utm_source")||"directo";
+document.getElementById("lista").innerHTML=REPOS.map((x,i)=>`<article class="card"><h2>${i+1}. ${x.n}</h2><p class="uso">${x.uso}</p><p class="ej">${x.ej}</p><a class="btn" data-repo="${x.r}" href="${x.u}?utm_source=reposiavirales&utm_medium=${encodeURIComponent(src)}&utm_campaign=embudo14d" target="_blank" rel="noopener">Ver en GitHub →</a></article>`).join("");
+document.querySelectorAll("a.btn").forEach(a=>a.addEventListener("click",()=>{
+  const k="clics:"+a.dataset.repo;localStorage.setItem(k,(+localStorage.getItem(k)||0)+1);
+}));
+</script></body></html>
