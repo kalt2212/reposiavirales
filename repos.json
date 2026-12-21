@@ -1,45 +1,13 @@
 {
-  "actualizado": "2026-12-20",
-  "fuente_video": "2026-12-20 repos que parecen mentira (TOFU)",
+  "actualizado": "2026-12-21",
+  "fuente_video": "2026-12-21 tu agente crea imagen, vídeo y 3D (MOFU tutorial)",
   "repos": [
     {
-      "nombre": "VoiceStudio",
-      "repo": "debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "uso": "Clona y diseña voces y dobla vídeos en tu propio ordenador, en 646 idiomas, sin subir tu audio a la nube.",
-      "ejemplo": "Ejemplo: grabas tu vídeo en español y lo doblas a otro idioma con tu misma voz, todo en local.",
-      "afiliacion": null
-    },
-    {
-      "nombre": "GNM",
-      "repo": "google/GNM",
-      "url": "https://github.com/google/GNM",
-      "uso": "Modelo abierto de Google para crear cabezas humanas en 3D que se ajustan como un molde.",
-      "ejemplo": "Ejemplo: cambias los rasgos de un avatar o personaje 3D moviendo parámetros, sin esculpir desde cero.",
-      "afiliacion": null
-    },
-    {
-      "nombre": "Bob",
-      "repo": "Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "uso": "Tu agente de IA crea escenas 3D con iluminación realista desde un solo archivo de 1,1 MB, sin dependencias.",
-      "ejemplo": "Ejemplo: le pides una escena con una lámpara y sombras, y la genera escribiendo un guion corto.",
-      "afiliacion": null
-    },
-    {
-      "nombre": "ds4",
-      "repo": "antirez/ds4",
-      "url": "https://github.com/antirez/ds4",
-      "uso": "Motor para ejecutar DeepSeek 4 Flash y PRO en local, en Mac o con tarjeta gráfica CUDA o ROCm.",
-      "ejemplo": "Ejemplo: chateas con el modelo en tu ordenador sin pagar por cada respuesta.",
-      "afiliacion": null
-    },
-    {
-      "nombre": "Agentic Awesome Skills",
-      "repo": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "uso": "3.823 habilidades reutilizables para agentes como Claude Code, Codex, Cursor y Gemini CLI.",
-      "ejemplo": "Ejemplo: tu agente elige la habilidad de revisión de código y la aplica antes de entregar el cambio.",
+      "nombre": "Scenario Agent Skills",
+      "repo": "scenario-labs/skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "uso": "Habilidades para que tu agente (Claude Code, Cursor, Codex y más de 70) cree imágenes, vídeo, audio y modelos 3D a través de Scenario: elige el modelo, te dice el precio antes de gastar y mantiene tu personaje o tu marca consistentes.",
+      "ejemplo": "Ejemplo en 3 pasos: 1) npx skills add scenario-labs/skills · 2) conecta el MCP de Scenario a tu agente · 3) pídele «la portada con mi personaje» y el mismo personaje sale igual en imagen, vídeo y 3D. Necesitas cuenta de Scenario.",
       "afiliacion": null
     }
   ]
