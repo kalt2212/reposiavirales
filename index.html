@@ -11,13 +11,13 @@ a.btn{display:inline-block;background:#ffd84d;color:#07122b;font-weight:700;text
 footer{color:#93a5d8;font-size:.85rem;margin-top:28px}.tag{display:inline-block;background:#16295c;border-radius:999px;padding:4px 10px;font-size:.8rem;color:#b9c6ff}
 </style></head><body><main>
 <span class="tag">@reposiavirales · repos de hoy</span>
-<h1>Tu agente ya crea imagen, vídeo y 3D</h1>
+<h1>3 repos que parecen mentira</h1>
 <p class="sub">Para qué sirve cada uno, con un ejemplo concreto. Enlace oficial a GitHub en cada tarjeta.</p>
 <div id="lista"></div>
 <footer>Contenido creado con ayuda de IA. Enlaces oficiales a GitHub; si algún enlace futuro es de afiliación, irá marcado como tal. Sin promesas de ingresos ni testimonios inventados.</footer>
 </main>
 <script>
-const REPOS=[{"n": "Scenario Agent Skills", "r": "scenario-labs/skills", "u": "https://github.com/scenario-labs/skills", "uso": "Habilidades para que tu agente (Claude Code, Cursor, Codex y más de 70) cree imágenes, vídeo, audio y modelos 3D a través de Scenario: elige el modelo, te dice el precio antes de gastar y mantiene tu personaje o tu marca consistentes.", "ej": "Ejemplo en 3 pasos: 1) npx skills add scenario-labs/skills · 2) conecta el MCP de Scenario a tu agente · 3) pídele «la portada con mi personaje» y el mismo personaje sale igual en imagen, vídeo y 3D. Necesitas cuenta de Scenario."}];
+const REPOS=[{"n": "NOCA, de NVIDIA", "r": "NVIDIA/NOCA", "u": "https://github.com/NVIDIA/NOCA", "uso": "Agente experimental que usa escritorio, navegador y terminal en máquinas aisladas, para estudiar cómo los agentes manejan ordenadores con controles de seguridad.", "ej": "Ejemplo: planifica un viaje en tren para dos en una web de reservas y te enseña cada paso que da."}, {"n": "Reverse API Engineer", "r": "kalil0321/reverse-api-engineer", "u": "https://github.com/kalil0321/reverse-api-engineer", "uso": "Convierte una web en una API: navega (tú o un agente), captura el tráfico y genera un cliente tipado en Python, JavaScript, TypeScript y más.", "ej": "Ejemplo: busca empleos en una página de carreras y obtén los datos desde tu código, sin copiar peticiones a mano en DevTools."}, {"n": "Transitions.dev", "r": "Jakubantalik/transitions.dev", "u": "https://github.com/Jakubantalik/transitions.dev", "uso": "Colección de transiciones CSS reutilizables con snippet listo para copiar: tarjeta que crece, modal suave, badge de notificación y más.", "ej": "Ejemplo: npx transitions-dev add card-resize y tu tarjeta se redimensiona con una animación profesional, gratis y sin cuenta."}];
 const src=new URLSearchParams(location.search).get("utm_source")||"directo";
 document.getElementById("lista").innerHTML=REPOS.map((x,i)=>`<article class="card"><h2>${i+1}. ${x.n}</h2><p class="uso">${x.uso}</p><p class="ej">${x.ej}</p><a class="btn" data-repo="${x.r}" href="${x.u}?utm_source=reposiavirales&utm_medium=${encodeURIComponent(src)}&utm_campaign=embudo14d" target="_blank" rel="noopener">Ver en GitHub →</a></article>`).join("");
 document.querySelectorAll("a.btn").forEach(a=>a.addEventListener("click",()=>{
