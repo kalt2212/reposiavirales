@@ -1,29 +1,13 @@
 {
-  "actualizado": "2026-12-22",
-  "fuente_video": "2026-12-22 3 repos que parecen mentira (TOFU ranking)",
+  "actualizado": "2026-12-23",
+  "fuente_video": "2026-12-23 Tu IA diseña webs feas (MOFU tutorial)",
   "repos": [
     {
-      "nombre": "NOCA, de NVIDIA",
-      "repo": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "uso": "Agente experimental que usa escritorio, navegador y terminal en máquinas aisladas, para estudiar cómo los agentes manejan ordenadores con controles de seguridad.",
-      "ejemplo": "Ejemplo: planifica un viaje en tren para dos en una web de reservas y te enseña cada paso que da.",
-      "afiliacion": null
-    },
-    {
-      "nombre": "Reverse API Engineer",
-      "repo": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "uso": "Convierte una web en una API: navega (tú o un agente), captura el tráfico y genera un cliente tipado en Python, JavaScript, TypeScript y más.",
-      "ejemplo": "Ejemplo: busca empleos en una página de carreras y obtén los datos desde tu código, sin copiar peticiones a mano en DevTools.",
-      "afiliacion": null
-    },
-    {
-      "nombre": "Transitions.dev",
-      "repo": "Jakubantalik/transitions.dev",
-      "url": "https://github.com/Jakubantalik/transitions.dev",
-      "uso": "Colección de transiciones CSS reutilizables con snippet listo para copiar: tarjeta que crece, modal suave, badge de notificación y más.",
-      "ejemplo": "Ejemplo: npx transitions-dev add card-resize y tu tarjeta se redimensiona con una animación profesional, gratis y sin cuenta.",
+      "nombre": "UI UX Pro Max",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "uso": "Skill de diseño para tu agente de IA: antes de escribir código genera el sistema de diseño (estilo, colores y tipografía) con reglas para 194 sectores y lista de control de contraste y responsive.",
+      "ejemplo": "Ejemplo en 3 pasos: npm install -g ui-ux-pro-max-cli, luego uipro init --ai claude, y pide «crea la landing de mi spa»: se activa sola.",
       "afiliacion": null
     }
   ]
