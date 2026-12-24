@@ -1,13 +1,29 @@
 {
-  "actualizado": "2026-12-23",
-  "fuente_video": "2026-12-23 Tu IA diseña webs feas (MOFU tutorial)",
+  "actualizado": "2026-12-24",
+  "fuente_video": "2026-12-24 Tu agente ya programa sin ti delante (TOFU)",
   "repos": [
     {
-      "nombre": "UI UX Pro Max",
-      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "uso": "Skill de diseño para tu agente de IA: antes de escribir código genera el sistema de diseño (estilo, colores y tipografía) con reglas para 194 sectores y lista de control de contraste y responsive.",
-      "ejemplo": "Ejemplo en 3 pasos: npm install -g ui-ux-pro-max-cli, luego uipro init --ai claude, y pide «crea la landing de mi spa»: se activa sola.",
+      "nombre": "Orca",
+      "repo": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "uso": "Una flota de bots con tu suscripción de Claude Code o Codex: les pides desde Slack o el móvil y vuelves a una pull request probada.",
+      "ejemplo": "Ejemplo: pide a un bot que arregle un bug desde Slack y revisa su pull request en Orca.",
+      "afiliacion": null
+    },
+    {
+      "nombre": "T3 Code",
+      "repo": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "uso": "Controla Claude Code y Codex desde cualquier ordenador o teléfono, con tus suscripciones y los hilos en el mismo sitio.",
+      "ejemplo": "Ejemplo: empiezas un hilo en tu mesa y apruebas el siguiente paso desde el móvil en el sofá.",
+      "afiliacion": null
+    },
+    {
+      "nombre": "DemoLab",
+      "repo": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "uso": "Skills del equipo de Gemini para que tu agente investigue en profundidad y diseñe webs con criterio.",
+      "ejemplo": "Ejemplo: npx skills add google-gemini/demolab --skill deep-research para informes con fuentes citadas.",
       "afiliacion": null
     }
   ]
