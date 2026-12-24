@@ -11,13 +11,13 @@ a.btn{display:inline-block;background:#ffd84d;color:#07122b;font-weight:700;text
 footer{color:#93a5d8;font-size:.85rem;margin-top:28px}.tag{display:inline-block;background:#16295c;border-radius:999px;padding:4px 10px;font-size:.8rem;color:#b9c6ff}
 </style></head><body><main>
 <span class="tag">@reposiavirales · repos de hoy</span>
-<h1>3 repos que parecen mentira</h1>
+<h1>Tu agente ya programa sin ti delante</h1>
 <p class="sub">Para qué sirve cada uno, con un ejemplo concreto. Enlace oficial a GitHub en cada tarjeta.</p>
 <div id="lista"></div>
 <footer>Contenido creado con ayuda de IA. Enlaces oficiales a GitHub; si algún enlace futuro es de afiliación, irá marcado como tal. Sin promesas de ingresos ni testimonios inventados.</footer>
 </main>
 <script>
-const REPOS=[{"n": "UI UX Pro Max", "r": "nextlevelbuilder/ui-ux-pro-max-skill", "u": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill", "uso": "Skill de diseño para tu agente de IA: antes de escribir código genera el sistema de diseño (estilo, colores y tipografía) con reglas para 194 sectores y lista de control de contraste y responsive.", "ej": "Ejemplo en 3 pasos: npm install -g ui-ux-pro-max-cli, luego uipro init --ai claude, y pide «crea la landing de mi spa»: se activa sola."}];
+const REPOS=[{"n": "Orca", "r": "stablyai/orca", "u": "https://github.com/stablyai/orca", "uso": "Una flota de bots con tu suscripción de Claude Code o Codex: les pides desde Slack o el móvil y vuelves a una pull request probada.", "ej": "Ejemplo: pide a un bot que arregle un bug desde Slack y revisa su pull request en Orca."}, {"n": "T3 Code", "r": "pingdotgg/t3code", "u": "https://github.com/pingdotgg/t3code", "uso": "Controla Claude Code y Codex desde cualquier ordenador o teléfono, con tus suscripciones y los hilos en el mismo sitio.", "ej": "Ejemplo: empiezas un hilo en tu mesa y apruebas el siguiente paso desde el móvil en el sofá."}, {"n": "DemoLab", "r": "google-gemini/demolab", "u": "https://github.com/google-gemini/demolab", "uso": "Skills del equipo de Gemini para que tu agente investigue en profundidad y diseñe webs con criterio.", "ej": "Ejemplo: npx skills add google-gemini/demolab --skill deep-research para informes con fuentes citadas."}];
 const src=new URLSearchParams(location.search).get("utm_source")||"directo";
 document.getElementById("lista").innerHTML=REPOS.map((x,i)=>`<article class="card"><h2>${i+1}. ${x.n}</h2><p class="uso">${x.uso}</p><p class="ej">${x.ej}</p><a class="btn" data-repo="${x.r}" href="${x.u}?utm_source=reposiavirales&utm_medium=${encodeURIComponent(src)}&utm_campaign=embudo14d" target="_blank" rel="noopener">Ver en GitHub →</a></article>`).join("");
 document.querySelectorAll("a.btn").forEach(a=>a.addEventListener("click",()=>{
