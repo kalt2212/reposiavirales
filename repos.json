@@ -1,29 +1,29 @@
 {
-  "actualizado": "2026-12-24",
-  "fuente_video": "2026-12-24 Tu agente ya programa sin ti delante (TOFU)",
+  "actualizado": "2026-12-25",
+  "fuente_video": "2026-12-25 Tu agente ya crea videojuegos enteros (TOFU)",
   "repos": [
     {
-      "nombre": "Orca",
-      "repo": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "uso": "Una flota de bots con tu suscripción de Claude Code o Codex: les pides desde Slack o el móvil y vuelves a una pull request probada.",
-      "ejemplo": "Ejemplo: pide a un bot que arregle un bug desde Slack y revisa su pull request en Orca.",
+      "nombre": "Agent Sprite Forge",
+      "repo": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "uso": "Skills para que tu agente convierta una petición en arte 2D: personajes, movimientos, mapas y juegos enteros jugables en el navegador.",
+      "ejemplo": "Ejemplo: pide un héroe y obtén su set de sprites con acciones y un juego jugable en el navegador.",
       "afiliacion": null
     },
     {
-      "nombre": "T3 Code",
-      "repo": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "uso": "Controla Claude Code y Codex desde cualquier ordenador o teléfono, con tus suscripciones y los hilos en el mismo sitio.",
-      "ejemplo": "Ejemplo: empiezas un hilo en tu mesa y apruebas el siguiente paso desde el móvil en el sofá.",
+      "nombre": "Open Code Review",
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "uso": "El revisor de código interno de Alibaba, ahora abierto: revisa tu código línea a línea y caza fallos antes de producción.",
+      "ejemplo": "Ejemplo: npx skills add alibaba/open-code-review y pide a tu agente que revise tu rama.",
       "afiliacion": null
     },
     {
-      "nombre": "DemoLab",
-      "repo": "google-gemini/demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "uso": "Skills del equipo de Gemini para que tu agente investigue en profundidad y diseñe webs con criterio.",
-      "ejemplo": "Ejemplo: npx skills add google-gemini/demolab --skill deep-research para informes con fuentes citadas.",
+      "nombre": "Monty",
+      "repo": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "uso": "Ejecuta el código Python que escribe tu agente en una jaula segura, sin acceso a tus archivos ni a internet.",
+      "ejemplo": "Ejemplo: uv add pydantic-monty y corre el código del modelo dentro de la sandbox.",
       "afiliacion": null
     }
   ]
