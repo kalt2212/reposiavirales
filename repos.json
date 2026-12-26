@@ -1,29 +1,13 @@
 {
-  "actualizado": "2026-12-25",
-  "fuente_video": "2026-12-25 Tu agente ya crea videojuegos enteros (TOFU)",
+  "actualizado": "2026-12-26",
+  "fuente_video": "2026-12-26 Deja de leer noticias: Horizon en 3 pasos (MOFU)",
   "repos": [
     {
-      "nombre": "Agent Sprite Forge",
-      "repo": "0x0funky/agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "uso": "Skills para que tu agente convierta una petición en arte 2D: personajes, movimientos, mapas y juegos enteros jugables en el navegador.",
-      "ejemplo": "Ejemplo: pide un héroe y obtén su set de sprites con acciones y un juego jugable en el navegador.",
-      "afiliacion": null
-    },
-    {
-      "nombre": "Open Code Review",
-      "repo": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "uso": "El revisor de código interno de Alibaba, ahora abierto: revisa tu código línea a línea y caza fallos antes de producción.",
-      "ejemplo": "Ejemplo: npx skills add alibaba/open-code-review y pide a tu agente que revise tu rama.",
-      "afiliacion": null
-    },
-    {
-      "nombre": "Monty",
-      "repo": "pydantic/monty",
-      "url": "https://github.com/pydantic/monty",
-      "uso": "Ejecuta el código Python que escribe tu agente en una jaula segura, sin acceso a tus archivos ni a internet.",
-      "ejemplo": "Ejemplo: uv add pydantic-monty y corre el código del modelo dentro de la sandbox.",
+      "nombre": "Horizon",
+      "repo": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "uso": "Tu radar de noticias con IA: recoge RSS, Hacker News, Reddit, X y GitHub, puntúa cada noticia del 0 al 10, elimina duplicados y te deja un resumen diario ordenado en tu correo o tu propia web (de momento en inglés y chino).",
+      "ejemplo": "Ejemplo: npx skills add Thysrael/Horizon --skill horizon -g, luego uv run horizon-wizard para elegir temas y uv run horizon cada mañana.",
       "afiliacion": null
     }
   ]
