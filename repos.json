@@ -1,13 +1,29 @@
 {
-  "actualizado": "2026-12-26",
-  "fuente_video": "2026-12-26 Deja de leer noticias: Horizon en 3 pasos (MOFU)",
+  "actualizado": "2026-12-27",
+  "fuente_video": "2026-12-27 Tu agente ya lee internet: 3 repos (BOFU)",
   "repos": [
     {
-      "nombre": "Horizon",
-      "repo": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "uso": "Tu radar de noticias con IA: recoge RSS, Hacker News, Reddit, X y GitHub, puntúa cada noticia del 0 al 10, elimina duplicados y te deja un resumen diario ordenado en tu correo o tu propia web (de momento en inglés y chino).",
-      "ejemplo": "Ejemplo: npx skills add Thysrael/Horizon --skill horizon -g, luego uv run horizon-wizard para elegir temas y uv run horizon cada mañana.",
+      "nombre": "Agent Reach",
+      "repo": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "uso": "Ojos para tu agente de IA: lee y busca en X, Reddit, YouTube y GitHub sin pagar APIs (algunos canales piden iniciar sesión). Hoy: 126.327 estrellas, +1.925 en un día.",
+      "ejemplo": "Ejemplo: pídele a tu agente «busca en Reddit qué opinan de esta herramienta y resúmeme los comentarios».",
+      "afiliacion": null
+    },
+    {
+      "nombre": "MinerU",
+      "repo": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "uso": "Convierte PDF y documentos de Office, incluso escaneados, en Markdown o JSON ordenado con tablas y fórmulas, listo para tu IA. Hoy: 86.987 estrellas, +962 en un día.",
+      "ejemplo": "Ejemplo: extrae las tablas de un informe escaneado y pásaselas a tu IA para que lo analice.",
+      "afiliacion": null
+    },
+    {
+      "nombre": "Everything",
+      "repo": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "uso": "Alternativas abiertas y gratuitas a Excel, Word, Photoshop y mucho más, para probar directamente en la web. Hoy: 13.866 estrellas, +1.465 en un día.",
+      "ejemplo": "Ejemplo: abre su hoja de cálculo en el navegador y trabaja sin pagar la suscripción de Office.",
       "afiliacion": null
     }
   ]
