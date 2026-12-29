@@ -1,29 +1,13 @@
 {
-  "actualizado": "2026-12-27",
-  "fuente_video": "2026-12-27 Tu agente ya lee internet: 3 repos (BOFU)",
+  "actualizado": "2026-12-29",
+  "fuente_video": "2026-12-29 Sin línea de tiempo: raea (corrección de lanzamiento)",
   "repos": [
     {
-      "nombre": "Agent Reach",
-      "repo": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "uso": "Ojos para tu agente de IA: lee y busca en X, Reddit, YouTube y GitHub sin pagar APIs (algunos canales piden iniciar sesión). Hoy: 126.327 estrellas, +1.925 en un día.",
-      "ejemplo": "Ejemplo: pídele a tu agente «busca en Reddit qué opinan de esta herramienta y resúmeme los comentarios».",
-      "afiliacion": null
-    },
-    {
-      "nombre": "MinerU",
-      "repo": "opendatalab/MinerU",
-      "url": "https://github.com/opendatalab/MinerU",
-      "uso": "Convierte PDF y documentos de Office, incluso escaneados, en Markdown o JSON ordenado con tablas y fórmulas, listo para tu IA. Hoy: 86.987 estrellas, +962 en un día.",
-      "ejemplo": "Ejemplo: extrae las tablas de un informe escaneado y pásaselas a tu IA para que lo analice.",
-      "afiliacion": null
-    },
-    {
-      "nombre": "Everything",
-      "repo": "HeyPuter/everything",
-      "url": "https://github.com/HeyPuter/everything",
-      "uso": "Alternativas abiertas y gratuitas a Excel, Word, Photoshop y mucho más, para probar directamente en la web. Hoy: 13.866 estrellas, +1.465 en un día.",
-      "ejemplo": "Ejemplo: abre su hoja de cálculo en el navegador y trabaja sin pagar la suscripción de Office.",
+      "nombre": "raea",
+      "repo": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "uso": "Le describes a tu IA el vídeo, la animación, el 3D o el juego que quieres, lo escribe como código y lo renderiza en tu propio ordenador, con tu GPU. Funciona con tu IA de siempre (Claude, ChatGPT o un modelo local) en Mac, Windows y Linux. Hoy: 7.438 estrellas, +222 en un día. Proyecto joven y aún inestable, especialmente en Linux y Windows.",
+      "ejemplo": "Ejemplo: pides «un anuncio animado de mi producto» en el chat y ves el resultado aparecer en pantalla para revisarlo y pedir cambios, sin pagar un editor de vídeo.",
       "afiliacion": null
     }
   ]
