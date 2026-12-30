@@ -1,13 +1,13 @@
 {
-  "actualizado": "2026-12-29",
-  "fuente_video": "2026-12-29 Sin línea de tiempo: raea (corrección de lanzamiento)",
+  "actualizado": "2026-12-30",
+  "fuente_video": "2026-12-30 ¿Tu web con IA se ve igual?: Impeccable (corrección de lanzamiento)",
   "repos": [
     {
-      "nombre": "raea",
-      "repo": "shinyobjectz/raea",
-      "url": "https://github.com/shinyobjectz/raea",
-      "uso": "Le describes a tu IA el vídeo, la animación, el 3D o el juego que quieres, lo escribe como código y lo renderiza en tu propio ordenador, con tu GPU. Funciona con tu IA de siempre (Claude, ChatGPT o un modelo local) en Mac, Windows y Linux. Hoy: 7.438 estrellas, +222 en un día. Proyecto joven y aún inestable, especialmente en Linux y Windows.",
-      "ejemplo": "Ejemplo: pides «un anuncio animado de mi producto» en el chat y ves el resultado aparecer en pantalla para revisarlo y pedir cambios, sin pagar un editor de vídeo.",
+      "nombre": "Impeccable",
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "uso": "Le da a tu agente de código comandos de diseño con nombre propio —pulir, auditar, criticar— y detecta degradados morados, tarjetas dentro de tarjetas y texto gris sobre color antes de publicar. Se instala con un comando.",
+      "ejemplo": "Ejemplo: le pides auditar tu página de precios y te señala los tics típicos de web hecha con IA para corregirlos antes de publicar.",
       "afiliacion": null
     }
   ]
