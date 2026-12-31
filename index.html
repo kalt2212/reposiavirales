@@ -11,13 +11,13 @@ a.btn{display:inline-block;background:#ffd84d;color:#07122b;font-weight:700;text
 footer{color:#93a5d8;font-size:.85rem;margin-top:28px}.tag{display:inline-block;background:#16295c;border-radius:999px;padding:4px 10px;font-size:.8rem;color:#b9c6ff}
 </style></head><body><main>
 <span class="tag">@reposiavirales · repos de hoy</span>
-<h1>Editar vídeo sin línea de tiempo</h1>
+<h1>Pixel art plano, luz de verdad</h1>
 <p class="sub">Para qué sirve cada uno, con un ejemplo concreto. Enlace oficial a GitHub en cada tarjeta.</p>
 <div id="lista"></div>
 <footer>Contenido creado con ayuda de IA. Enlaces oficiales a GitHub; si algún enlace futuro es de afiliación, irá marcado como tal. Sin promesas de ingresos ni testimonios inventados.</footer>
 </main>
 <script>
-const REPOS=[{"n": "raea", "r": "shinyobjectz/raea", "u": "https://github.com/shinyobjectz/raea", "uso": "Le describes a tu IA el vídeo, la animación, el 3D o el juego que quieres, lo escribe como código y lo renderiza en tu propio ordenador, con tu GPU. Funciona con tu IA de siempre (Claude, ChatGPT o un modelo local) en Mac, Windows y Linux. Hoy: 7.438 estrellas, +222 en un día. Proyecto joven y aún inestable, especialmente en Linux y Windows.", "ej": "Ejemplo: pides «un anuncio animado de mi producto» en el chat y ves el resultado aparecer en pantalla para revisarlo y pedir cambios, sin pagar un editor de vídeo."}];
+const REPOS=[{"n": "Wet Pixels", "r": "DeadInternetStudios/wet-pixels", "u": "https://github.com/DeadInternetStudios/wet-pixels", "uso": "Skill para tu agente de código y kit en Python: dibujas tu personaje pixel art una vez y en Godot 4.8 recibe iluminación en tiempo real, clima y hora del día sin redibujar nada. Exporta sprites para cualquier motor. Salió el 30-dic-2026 y ya pasa de 3.000 estrellas; versión alpha.", "ej": "Ejemplo: metes tu caballero en Godot, mueves una lámpara y su sombra le sigue; cae lluvia y el suelo mojado refleja la luz."}];
 const src=new URLSearchParams(location.search).get("utm_source")||"directo";
 document.getElementById("lista").innerHTML=REPOS.map((x,i)=>`<article class="card"><h2>${i+1}. ${x.n}</h2><p class="uso">${x.uso}</p><p class="ej">${x.ej}</p><a class="btn" data-repo="${x.r}" href="${x.u}?utm_source=reposiavirales&utm_medium=${encodeURIComponent(src)}&utm_campaign=embudo14d" target="_blank" rel="noopener">Ver en GitHub →</a></article>`).join("");
 document.querySelectorAll("a.btn").forEach(a=>a.addEventListener("click",()=>{
