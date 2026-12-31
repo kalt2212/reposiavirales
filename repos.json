@@ -1,13 +1,13 @@
 {
-  "actualizado": "2026-12-30",
-  "fuente_video": "2026-12-30 ¿Tu web con IA se ve igual?: Impeccable (corrección de lanzamiento)",
+  "actualizado": "2026-12-31",
+  "fuente_video": "2026-12-31 Pixel art plano, luz de verdad: Wet Pixels (corrección de lanzamiento)",
   "repos": [
     {
-      "nombre": "Impeccable",
-      "repo": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "uso": "Le da a tu agente de código comandos de diseño con nombre propio —pulir, auditar, criticar— y detecta degradados morados, tarjetas dentro de tarjetas y texto gris sobre color antes de publicar. Se instala con un comando.",
-      "ejemplo": "Ejemplo: le pides auditar tu página de precios y te señala los tics típicos de web hecha con IA para corregirlos antes de publicar.",
+      "nombre": "Wet Pixels",
+      "repo": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "uso": "Skill para tu agente de código y kit en Python: dibujas tu personaje pixel art una vez y en Godot 4.8 recibe iluminación en tiempo real, clima y hora del día sin redibujar nada. Exporta sprites para cualquier motor. Salió el 30-dic-2026 y ya pasa de 3.000 estrellas; versión alpha.",
+      "ejemplo": "Ejemplo: metes tu caballero en Godot, mueves una lámpara y su sombra le sigue; cae lluvia y el suelo mojado refleja la luz.",
       "afiliacion": null
     }
   ]
