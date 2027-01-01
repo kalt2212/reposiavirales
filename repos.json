@@ -1,13 +1,13 @@
 {
-  "actualizado": "2026-12-31",
-  "fuente_video": "2026-12-31 Pixel art plano, luz de verdad: Wet Pixels (corrección de lanzamiento)",
+  "actualizado": "2027-01-01",
+  "fuente_video": "2027-01-01 Figma + Photoshop en tu navegador: Bleed (corrección de lanzamiento)",
   "repos": [
     {
-      "nombre": "Wet Pixels",
-      "repo": "DeadInternetStudios/wet-pixels",
-      "url": "https://github.com/DeadInternetStudios/wet-pixels",
-      "uso": "Skill para tu agente de código y kit en Python: dibujas tu personaje pixel art una vez y en Godot 4.8 recibe iluminación en tiempo real, clima y hora del día sin redibujar nada. Exporta sprites para cualquier motor. Salió el 30-dic-2026 y ya pasa de 3.000 estrellas; versión alpha.",
-      "ejemplo": "Ejemplo: metes tu caballero en Godot, mueves una lámpara y su sombra le sigue; cae lluvia y el suelo mojado refleja la luz.",
+      "nombre": "Bleed",
+      "repo": "anomalyco/bleed",
+      "url": "https://github.com/anomalyco/bleed",
+      "uso": "Editor de diseño gratuito en el navegador, sin cuenta: diseño, edición de foto, shaders en directo y código en un mismo lienzo. Abre archivos .fig y .psd, copia CSS, Tailwind o React, y tu agente de IA puede diseñar contigo vía MCP. Salió el 29-dic-2026; versión alpha.",
+      "ejemplo": "Ejemplo: abres tu diseño, retocas la foto en el mismo lienzo, tu agente mueve capas contigo y copias el resultado como código.",
       "afiliacion": null
     }
   ]
